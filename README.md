@@ -10,8 +10,9 @@
 |---|---|---|
 | ![라이브 예정까지 보이는 달력](images/1-calendar.png) | ![캘린더 링크로 일정 자동 등록](images/2-link.png) | ![공지를 붙여넣어 일정 추가](images/3-paste.png) |
 | ![예매예정과 예매완료 표시](images/4-ticket.png) | ![다가오는 공연 목록](images/5-list.png) | ![섬광 계산기](images/6-flash.png) |
+| ![멤버별 체키 기록](images/7-cheki.png) | ![비영리와 저작권 안내](images/8-notice.png) | |
 
-화면의 예매 표시는 예시입니다.
+화면의 예매 표시와 체키 기록은 예시입니다.
 
 ## 기능
 
